@@ -1,0 +1,10 @@
+# Local IDE and temporary artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+__pycache__/
+.env
+*.log
