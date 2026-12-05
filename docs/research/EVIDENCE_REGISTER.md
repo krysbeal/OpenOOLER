@@ -14,13 +14,13 @@ This is a **lead list**, not an assertion that all linked materials have been fu
 
 ## Claims requiring verification
 
-| Claim | Current status | Evidence needed |
-|---|---|---|
-| Reference unit has one or two TEC modules | Unknown | Direct teardown photo, markings and trace |
-| TECs connected in series | Community-reported on some units | Continuity and harness inspection on reference unit |
-| Original supply output and available capacity | Unknown | PSU nameplate and verified connector mapping |
-| WOP/OHP logic and fail-safe behavior | Unknown | Factory component identification and safe off-line tests |
-| Factory display/buttons can be reused | Unknown | Pinout and protocol characterization |
-| No public factory OOLER schematic exists | Not proven | Continued search; record scope of checked sources |
+Every claim records its date, source permalink, the specific unit or revision, measurement method, evidence class (see [CONTRIBUTING](../../CONTRIBUTING.md#evidence-policy)), and what the evidence does **not** establish. Use `—` where nothing has been recorded yet; do not leave a field blank.
 
-For each new claim record date, source permalink, the specific unit or revision, measurement method, and what the evidence does **not** establish.
+| Claim | Status | Evidence class | Unit / revision | Date | Source / permalink | Method | Does not establish | Evidence needed |
+|---|---|---|---|---|---|---|---|---|
+| Reference unit has one or two TEC modules | Unknown | Unverified | Reference unit | — | — | — | — | Direct teardown photo, markings and trace |
+| TECs connected in series | Community-reported on some units | Third-party reported | Not the reference unit | — | TBD: link the specific report(s) | — | That the reference unit or any other revision is wired the same way | Continuity and harness inspection on reference unit |
+| Original supply output and available capacity | Unknown | Unverified | Reference unit | — | — | — | — | PSU nameplate and verified connector mapping |
+| WOP/OHP logic and fail-safe behavior | Unknown | Unverified | Reference unit | — | — | — | — | Factory component identification and safe off-line tests |
+| Factory display/buttons can be reused | Unknown | Unverified | Reference unit | — | — | — | — | Pinout and protocol characterization |
+| No public factory OOLER schematic exists | Not proven | Unverified | All revisions | — | — | — | — | Continued search; record scope of checked sources |

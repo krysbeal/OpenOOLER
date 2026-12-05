@@ -45,6 +45,8 @@ Reuse the original OOLER enclosure and as many serviceable original components a
 - [Connection map template](docs/hardware/CONNECTOR_TEMPLATE.md)
 - [Research evidence register](docs/research/EVIDENCE_REGISTER.md)
 - [Characterization checklist](docs/testing/CHARACTERIZATION.md)
+- [Photo index](docs/testing/PHOTO_INDEX.md)
+- [Safety and test log](docs/testing/TEST_LOG.md)
 - [Safety requirements](docs/safety/SAFETY_REQUIREMENTS.md)
 - [Contributor guidelines](CONTRIBUTING.md)
 
